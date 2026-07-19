@@ -1,0 +1,5 @@
+[phases.setup]
+nixPkgs = ["poppler_utils", "python311"]
+
+[start]
+cmd = "python bot.py"
